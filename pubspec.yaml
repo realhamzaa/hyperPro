@@ -1,0 +1,75 @@
+name: hyper_pro
+description: A professional POS system with Clean Architecture
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.5.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # State Management
+  flutter_riverpod: ^2.5.1
+  riverpod_annotation: ^2.3.5
+
+  # Database
+  drift: ^2.18.0
+  sqlite3_flutter_libs: ^0.5.24
+  path_provider: ^2.1.4
+  path: ^1.9.0
+
+  # Routing
+  go_router: ^14.2.7
+
+  # Functional Programming
+  fpdart: ^1.1.0
+  freezed_annotation: ^2.4.4
+  json_annotation: ^4.9.0
+
+  # UI & Responsive
+  flutter_screenutil: ^5.9.3
+  google_fonts: ^6.2.1
+
+  # Utilities
+  intl: ^0.19.0
+  file_picker: ^8.1.2
+  mobile_scanner: ^5.2.3
+  fl_chart: ^0.69.0
+  crypto: ^3.0.5
+  shared_preferences: ^2.3.2
+
+  # Icons
+  cupertino_icons: ^1.0.8
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+  # Code Generation
+  build_runner: ^2.4.12
+  riverpod_generator: ^2.4.3
+  drift_dev: ^2.18.0
+  freezed: ^2.5.7
+  json_serializable: ^6.8.0
+  
+  # Linting
+  flutter_lints: ^4.0.0
+
+flutter:
+  uses-material-design: true
+  
+  fonts:
+    - family: GeezaPro
+      fonts:
+        - asset: assets/fonts/GeezaPro-Regular.ttf
+          weight: 400
+        - asset: assets/fonts/GeezaPro-Regular.ttf
+          weight: 700
+        - asset: assets/fonts/GeezaPro-Regular.ttf
+          weight: 600
+        - asset: assets/fonts/GeezaPro-Regular.ttf
+          weight: 500
+        - asset: assets/fonts/GeezaPro-Regular.ttf
+          weight: 300

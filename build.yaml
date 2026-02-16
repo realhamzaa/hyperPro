@@ -1,0 +1,22 @@
+targets:
+  $default:
+    builders:
+      freezed:
+        generate_for:
+          - lib/**/*.dart
+        options:
+          # Run build first so the generated file won't be removed afterwards
+          runs_before:
+            - json_serializable
+      json_serializable:
+        generate_for:
+          - lib/**/*.dart
+      riverpod_generator:
+        generate_for:
+          - lib/**/*.dart
+      drift_dev:
+        generate_for:
+          - lib/database/**/*.dart
+        options:
+          store_date_time_values_as_text: true
+          named_parameters: true
